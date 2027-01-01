@@ -32,9 +32,25 @@
 # else:
 #     print(f"The {num} number is odd.")
 
-n = int(input("Enter a number: "))
+# n = int(input("Enter a number: "))
 
-fact = 1
-for i in range (1 , n+1) :
-  fact = fact * i
-print(f"The factorial of {n} is {fact}.")
+# fact = 1
+# for i in range (1 , n+1) :
+#   fact = fact * i
+# print(f"The factorial of {n} is {fact}.")
+
+
+n = int(input("Enter a number: "))
+evenSum = 0
+oddSum = 0
+
+for i in range (1, n+1):
+  if(i % 2) == 0:
+    evenSum += i
+    print(f"{i} is even.")
+  else:
+    oddSum += i
+    print(f"{i} is odd.")
+
+print(f"The sum of even numbers from 1 to {n} is {evenSum}.")
+print(f"The sum of odd numbers from 1 to {n} is {oddSum}.")     
