@@ -1,0 +1,25 @@
+# a = 126
+# b = 130
+# print(a < b)
+
+
+# a = int(input("Enter a number: "))
+# b = int(input("Enter another number: "))
+
+# if(a == b):
+#   print("Numbers need to be different. Both numbers are equal")
+# else:
+#     if(a > b):
+#       print(a)
+#     else:
+#       print(b)
+
+
+gen = input("please tell your gender as M or F: ")
+
+if gen == "M" or gen == "m":
+  print("Good morning Sir")
+elif gen == "F" or gen == "f":
+  print("Good morning Mam")
+else:
+  print("Invalid input. Please enter M or F.")
