@@ -40,17 +40,27 @@
 # print(f"The factorial of {n} is {fact}.")
 
 
-n = int(input("Enter a number: "))
-evenSum = 0
-oddSum = 0
+# n = int(input("Enter a number: "))
+# evenSum = 0
+# oddSum = 0
+
+# for i in range (1, n+1):
+#   if(i % 2) == 0:
+#     evenSum += i
+#     print(f"{i} is even.")
+#   else:
+#     oddSum += i
+#     print(f"{i} is odd.")
+
+# print(f"The sum of even numbers from 1 to {n} is {evenSum}.")
+# print(f"The sum of odd numbers from 1 to {n} is {oddSum}.")
+
+
+n = int(input("for what number you want factor: "))
+factors = []
 
 for i in range (1, n+1):
-  if(i % 2) == 0:
-    evenSum += i
-    print(f"{i} is even.")
-  else:
-    oddSum += i
-    print(f"{i} is odd.")
-
-print(f"The sum of even numbers from 1 to {n} is {evenSum}.")
-print(f"The sum of odd numbers from 1 to {n} is {oddSum}.")     
+  if( n % i == 0):
+    factors.append(i)
+    print(f"{i} is a factor of {n}.")
+print(f"The factor of {n} is {len(factors)} factors are: {factors}")
