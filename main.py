@@ -56,11 +56,23 @@
 # print(f"The sum of odd numbers from 1 to {n} is {oddSum}.")
 
 
-n = int(input("for what number you want factor: "))
-factors = []
+# n = int(input("for what number you want factor: "))
+# factors = []
 
-for i in range (1, n+1):
-  if( n % i == 0):
-    factors.append(i)
+# for i in range (1, n+1):
+#   if( n % i == 0):
+#     factors.append(i)
+#     print(f"{i} is a factor of {n}.")
+# print(f"The factor of {n} is {len(factors)} factors are: {factors}")
+
+n = int(input("Enter your perfect number: "))
+sum = 0
+for i in range(1, n):
+  if(n % i == 0):
+    sum += i
     print(f"{i} is a factor of {n}.")
-print(f"The factor of {n} is {len(factors)} factors are: {factors}")
+print(f"The sum of factors of {n} is {sum}.")
+if (sum == n):
+  print(f"{n} is a perfect number.")
+else:
+  print(f"{n} is not a perfect number.")
