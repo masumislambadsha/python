@@ -15,11 +15,19 @@
 #       print(b)
 
 
-gen = input("please tell your gender as M or F: ")
+# gen = input("please tell your gender as M or F: ")
 
-if gen == "M" or gen == "m":
-  print("Good morning Sir")
-elif gen == "F" or gen == "f":
-  print("Good morning Mam")
+# if gen == "M" or gen == "m":
+#   print("Good morning Sir")
+# elif gen == "F" or gen == "f":
+#   print("Good morning Mam")
+# else:
+#   print("Invalid input. Please enter M or F.")
+
+
+num = int(input("Enter a number: "))
+
+if (num % 2 == 0):
+    print(f"The {num} number is even.")
 else:
-  print("Invalid input. Please enter M or F.")
+    print(f"The {num} number is odd.")
