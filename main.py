@@ -25,9 +25,16 @@
 #   print("Invalid input. Please enter M or F.")
 
 
-num = int(input("Enter a number: "))
+# num = int(input("Enter a number: "))
 
-if (num % 2 == 0):
-    print(f"The {num} number is even.")
-else:
-    print(f"The {num} number is odd.")
+# if (num % 2 == 0):
+#     print(f"The {num} number is even.")
+# else:
+#     print(f"The {num} number is odd.")
+
+n = int(input("Enter a number: "))
+
+fact = 1
+for i in range (1 , n+1) :
+  fact = fact * i
+print(f"The factorial of {n} is {fact}.")
