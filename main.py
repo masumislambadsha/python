@@ -154,7 +154,6 @@
 # hello(name)
 
 
-
 # def sum (a, b):
 #     print (f"The sum of the numbers is {a} , {b} : {a + b} " )
 
@@ -169,8 +168,30 @@
 # for i in nums:
 #     print(i)
 
-nums = [12, 34, 56, 78, 90]
+# nums = [12, 34, 56, 78, 90]
 
-nums.append(100)
-nums.insert(2, 200)
-print(nums)
+# nums.append(100)
+# nums.insert(2, 200)
+# print(nums)
+
+
+# positive and negative numbers in a list
+nums = [12, -34, 56, 0,  -78, 90, -100]
+
+positive_nums = []
+positive_sum = 0
+
+negative_nums = []
+negative_sum = 0
+
+
+for i in nums:
+    if i >= 0:
+        positive_nums.append(i)
+        positive_sum += i
+    else:
+        negative_nums.append(i)
+        negative_sum += i
+
+print(f"Positive numbers: {positive_nums} and sum of positive numbers: {positive_sum}")
+print(f"Negative numbers: {negative_nums} and sum of negative numbers: {negative_sum}")
