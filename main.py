@@ -146,16 +146,17 @@
 # else:
 #     print(f"Sorry, the correct number was {num}. Better luck next time!")
 
-name = input("Enter your name: ")
+# name = input("Enter your name: ")
 
-def hello(name):
-    print(f"Hello, {name}!")
+# def hello(name):
+#     print(f"Hello, {name}!")
 
-hello(name)
+# hello(name)
 
 
 
-def sum (a, b):
-    print (f"The sum of the numbers is {a} , {b} : {a + b} " )
+# def sum (a, b):
+#     print (f"The sum of the numbers is {a} , {b} : {a + b} " )
 
-sum (10, 20)
+# sum(10, 20)
+
