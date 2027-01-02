@@ -116,21 +116,32 @@
 #   print(f"{a} is not a palindrome.")
 
 
-a = 'skjdfh2jner@lasdfjhg343'
+# a = 'skjdfh2jner@lasdfjhg343'
 
-char = 0
-digit = 0
-special = 0
+# char = 0
+# digit = 0
+# special = 0
 
-for i in a:
+# for i in a:
 
-  if i.isalpha():
-    char += 1
-  if i.isdigit():
-    digit += 1
-  if(not i.isalpha() and not i.isdigit()):
-    special += 1
+#   if i.isalpha():
+#     char += 1
+#   if i.isdigit():
+#     digit += 1
+#   if(not i.isalpha() and not i.isdigit()):
+#     special += 1
 
-print(f"Characters: {char}")
-print(f"Digits: {digit}")
-print(f"Special characters: {special}")
+# print(f"Characters: {char}")
+# print(f"Digits: {digit}")
+# print(f"Special characters: {special}")
+
+import random
+num = random.randint(1, 10)
+print(num)
+
+guess = int(input("Guess a number between 1 and 10: "))
+
+if guess == num:
+    print("Congratulations! You guessed the correct number.")
+else:
+    print(f"Sorry, the correct number was {num}. Better luck next time!")
