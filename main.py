@@ -135,13 +135,27 @@
 # print(f"Digits: {digit}")
 # print(f"Special characters: {special}")
 
-import random
-num = random.randint(1, 10)
-print(num)
+# import random
+# num = random.randint(1, 10)
+# print(num)
 
-guess = int(input("Guess a number between 1 and 10: "))
+# guess = int(input("Guess a number between 1 and 10: "))
 
-if guess == num:
-    print("Congratulations! You guessed the correct number.")
-else:
-    print(f"Sorry, the correct number was {num}. Better luck next time!")
+# if guess == num:
+#     print("Congratulations! You guessed the correct number.")
+# else:
+#     print(f"Sorry, the correct number was {num}. Better luck next time!")
+
+name = input("Enter your name: ")
+
+def hello(name):
+    print(f"Hello, {name}!")
+
+hello(name)
+
+
+
+def sum (a, b):
+    print (f"The sum of the numbers is {a} , {b} : {a + b} " )
+
+sum (10, 20)
