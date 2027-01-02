@@ -201,4 +201,14 @@
 # print(f"Negative numbers: {negative_nums} and sum of negative numbers: {negative_sum}")
 # print(f"Total sum: {total_sum} and the mean is: {int(total_sum / total_count)}")
 
+nums = [12, -34, 56, 0, -78, 90, 592, -385, -100]
 
+highest = 0
+placement = 0
+
+for i in range(len(nums)):
+    if (nums[i] > highest):
+        highest = nums[i]
+        placement = i
+
+print(f"The highest number in the list is: {highest}, and its index is: {placement}")
