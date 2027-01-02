@@ -77,15 +77,26 @@
 # else:
 #   print(f"{n} is not a perfect number.")
 
-n = int(input("check if number is prime or not: "))
+# n = int(input("check if number is prime or not: "))
 
-count = 0
+# count = 0
 
-for i in range (1, n + 1) :
-  if n % i == 0:
-    count += 1
+# for i in range (1, n + 1) :
+#   if n % i == 0:
+#     count += 1
 
-if count > 2:
-      print(f"{n} is not a prime number.")
-else:
-      print(f"{n} is a prime number.")
+# if count > 2:
+#       print(f"{n} is not a prime number.")
+# else:
+#       print(f"{n} is a prime number.")
+
+a = "sheriyans"
+b = ""
+
+# print(a[::-1])
+
+for i in range(len(a)-1,-1,-1):
+  b = b + a[i]
+  print(a[i], )
+
+print(b)
