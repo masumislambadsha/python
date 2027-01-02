@@ -90,13 +90,27 @@
 # else:
 #       print(f"{n} is a prime number.")
 
-a = "sheriyans"
+# a = "sheriyans"
+# b = ""
+
+# # print(a[::-1])
+
+# for i in range(len(a)-1,-1,-1):
+#   b = b + a[i]
+#   print(a[i], )
+
+# print(b)
+
+
+a = input("Enter a string to check if it is a palindrome or not: ")
 b = ""
 
-# print(a[::-1])
 
 for i in range(len(a)-1,-1,-1):
   b = b + a[i]
-  print(a[i], )
 
-print(b)
+
+if(b.lower() == a.lower()):
+  print(f"{a} is a palindrome.")
+else:
+  print(f"{a} is not a palindrome.")
