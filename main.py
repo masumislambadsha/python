@@ -176,22 +176,29 @@
 
 
 # positive and negative numbers in a list
-nums = [12, -34, 56, 0,  -78, 90, -100]
+# nums = [12, -34, 56, 0, -78, 90, 592, -385, -100]
 
-positive_nums = []
-positive_sum = 0
+# positive_nums = []
+# positive_sum = 0
 
-negative_nums = []
-negative_sum = 0
+# negative_nums = []
+# negative_sum = 0
 
 
-for i in nums:
-    if i >= 0:
-        positive_nums.append(i)
-        positive_sum += i
-    else:
-        negative_nums.append(i)
-        negative_sum += i
+# for i in nums:
+#     if i >= 0:
+#         positive_nums.append(i)
+#         positive_sum += i
+#     else:
+#         negative_nums.append(i)
+#         negative_sum += i
 
-print(f"Positive numbers: {positive_nums} and sum of positive numbers: {positive_sum}")
-print(f"Negative numbers: {negative_nums} and sum of negative numbers: {negative_sum}")
+
+# total_sum = positive_sum + negative_sum
+# total_count = len(nums)
+
+# print(f"Positive numbers: {positive_nums} and sum of positive numbers: {positive_sum}")
+# print(f"Negative numbers: {negative_nums} and sum of negative numbers: {negative_sum}")
+# print(f"Total sum: {total_sum} and the mean is: {int(total_sum / total_count)}")
+
+
