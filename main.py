@@ -160,11 +160,17 @@
 
 # sum(10, 20)
 
+# nums = [12, 34, 56, 78, 90]
+
+# for i in range(len(nums)):
+#     print(nums[i])
+
+
+# for i in nums:
+#     print(i)
+
 nums = [12, 34, 56, 78, 90]
 
-for i in range(len(nums)):
-    print(nums[i])
-
-
-for i in nums:
-    print(i)
+nums.append(100)
+nums.insert(2, 200)
+print(nums)
