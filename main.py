@@ -102,15 +102,35 @@
 # print(b)
 
 
-a = input("Enter a string to check if it is a palindrome or not: ")
-b = ""
+# a = input("Enter a string to check if it is a palindrome or not: ")
+# b = ""
 
 
-for i in range(len(a)-1,-1,-1):
-  b = b + a[i]
+# for i in range(len(a)-1,-1,-1):
+#   b = b + a[i]
 
 
-if(b.lower() == a.lower()):
-  print(f"{a} is a palindrome.")
-else:
-  print(f"{a} is not a palindrome.")
+# if(b.lower() == a.lower()):
+#   print(f"{a} is a palindrome.")
+# else:
+#   print(f"{a} is not a palindrome.")
+
+
+a = 'skjdfh2jner@lasdfjhg343'
+
+char = 0
+digit = 0
+special = 0
+
+for i in a:
+
+  if i.isalpha():
+    char += 1
+  if i.isdigit():
+    digit += 1
+  if(not i.isalpha() and not i.isdigit()):
+    special += 1
+
+print(f"Characters: {char}")
+print(f"Digits: {digit}")
+print(f"Special characters: {special}")
